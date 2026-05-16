@@ -2,6 +2,8 @@
 
 Built by Arghya Sikdar
 
+Download link: https://argusproxy.vercel.app/
+
 ARGUS is an interactive, SSL/TLS-capable cybersecurity proxy for inspecting,
 capturing, replaying, and modifying HTTP/1, HTTP/2, WebSocket, TCP, UDP, and DNS
 traffic.
